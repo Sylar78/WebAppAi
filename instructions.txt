@@ -1,0 +1,83 @@
+Purpose: Create a distinctive, layered text logo that serves as the brand identifier.
+
+Requirements:
+
+Container Design:
+Yellow background (#F4D03F)
+Subtle rounded corners
+Responsive padding (px-6 py-3)
+Scale effect on hover (1.05)
+Typography Specifications:
+
+Font: Lilita One (Google Fonts)
+Letter spacing: 0.2em
+Text size: 24px (text-2xl)
+Case: All uppercase
+Word spacing: gap-2
+Layered Text Effect:
+
+Front layer: Light white text
+Back layer: Black shadow text
+Shadow offset: -4px left, -4px bottom
+Z-index management for proper layering
+Animation Specifications:
+
+Hover scale: 1.05
+Transition duration: 300ms
+Smooth easing function
+Group hover implementation
+Key Features:
+
+Three-word structure with consistent gaps
+Double-layered text for depth
+Interactive hover state
+Responsive scaling
+Proper contrast ratio
+Styling Notes:
+
+Maintain consistent shadow offset
+Ensure proper spacing between words
+Keep container padding proportional
+Implement smooth transitions
+Asset Configuration
+1. Image Assets
+Hero Slider Images
+- Image 1: https://img.freepik.com/photos-gratuite/trois-amis-ensemble-manger-pizza-dans-cafe_1303-26152.jpg
+- Image 2: https://img.freepik.com/photos-gratuite/pizza-pepperoni-table_140725-5396.jpg
+- Image 3: https://img.freepik.com/photos-premium/pizza-fraichement-cuite-champignons-pepperoni-olives-du-basilic_715003-13553.jpg
+Story Section Image
+https://img.freepik.com/photos-gratuite/ancien-chef-pizzeria-portrait-realiste-du-chef-au-travail-livrant-pizzas-fraiches-i_166373-6607.jpg
+2. Color System
+:root {
+  --primary-color: #cd291e; /* Accent Red */
+  --secondary-color: #fdb912; /* Accent Yellow */
+  --light-color: #fff9ee; /* Light White */
+  --dark-color: #231f20; /* Custom Grey */
+  --accent-color: #316131; /* Dark Green */
+}
+Usage in Tailwind:
+
+module.exports = {
+  theme: {
+    extend: {
+      colors: {
+        "accent-red": "#CD291E",
+        "accent-yellow": "#FDB912",
+        "light-white": "#FFF9EE",
+        "custom-grey": "#231F20",
+        "dark-green": "#316131",
+      }
+    }
+  }
+}
+3. Image Configuration
+Add to next.config.js:
+
+images: {
+  remotePatterns: [
+    {
+      protocol: "https",
+      hostname: "img.freepik.com",
+    },
+  ],
+}
